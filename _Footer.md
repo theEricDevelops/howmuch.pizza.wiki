@@ -1,0 +1,1 @@
+Check out the current release by going to [howmuch.pizza](https://howmuch.pizza). Or visit my personal site by going to [ericbaker.me](https://ericbaker.me).
